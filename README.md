@@ -64,7 +64,8 @@ illustrated-textbook-maker/
 ## 自己跑一遍验收脚本
 
 ```bash
-cd illustrated-textbook-maker
+git clone https://github.com/chen66-chen/video-to-textbook.git
+cd video-to-textbook
 
 # 课本示例：应 16/16
 python3 scripts/build_textbook.py examples/agent-loop-v4.spec.json /tmp/agent-loop-v4.html
